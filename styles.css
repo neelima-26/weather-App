@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #222;
+}
+
+.card{
+    width: 420px;
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    color: #fff;
+    margin: 100px auto;
+    border-radius: 20px;
+    padding: 30px 25px;
+    text-align: center;
+}
+
+/* Search */
+.search{
+    display: flex;
+    align-items: center;
+}
+
+.search input{
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    padding: 15px 20px;
+    height: 50px;
+    border-radius: 25px;
+    flex: 1;
+    margin-right: 12px;
+    font-size: 16px;
+}
+
+.search button{
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Weather */
+.main-icon{
+    font-size: 90px;
+    margin-top: 30px;
+}
+
+.temp{
+    font-size: 64px;
+    font-weight: 500;
+}
+
+.city{
+    font-size: 36px;
+    font-weight: 400;
+    margin-top: -5px;
+}
+
+/* Details */
+.details{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.col{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+}
+
+.col i{
+    font-size: 30px;
+}
+
+.humidity, .wind{
+    font-size: 20px;
+}
